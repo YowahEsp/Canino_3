@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-04T17:41:53.031Z",
+  "generatedAt": "2026-12-05T00:36:48.097Z",
   "es": [
     {
       "id": "es-0",
+      "title": "¿Los perros entienden lo que les decimos?",
+      "description": "Algunos perros aprenden cientos de nombres y su cerebro distingue palabras y entonaciones. Eso no significa que comprendan el lenguaje como nosotros, y la diferencia resulta muy reveladora.",
+      "url": "https://muyinteresante.okdiario.com/naturaleza/perros-entienden-palabras-gestos-cerebro.html",
+      "urlToImage": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/a26120112-perros-entienden-palabras-gestos-cerebro-portada-schema.jpg",
+      "publishedAt": "2026-12-04 12:25:00",
+      "sourceName": "muyinteresante"
+    },
+    {
+      "id": "es-1",
+      "title": "Crueldad animal: Policía rescata a perrito abandonado en apartamento en Cali, tras 20 días sin comida",
+      "description": "El perro fue trasladado al Centro de Bienestar Animal para recibir valoración médico veterinaria.",
+      "url": "https://www.elpais.com.co/cali/crueldad-animal-policia-rescata-a-perrito-abandonado-en-apartamento-en-cali-tras-20-dias-sin-comida-0407.html",
+      "urlToImage": "https://semana-el-pais-prod.web.arc-cdn.net/resizer/v2/ECAHG6DBDVFOHKYPWTEOV4YNX4.png?auth=40dc748cb00a63f2d604f8d5a5abd58fa2e00f42d5542ced3697bddb6a3b9244&smart=true&width=992&height=558",
+      "publishedAt": "2026-12-04 12:20:07",
+      "sourceName": "elpaiscl"
+    },
+    {
+      "id": "es-2",
+      "title": "Relatos de hace rato",
+      "description": "Las vísceras le brotaban, y la sangre cubría la mayor parte de su cuerpo, que presentaba múltiples heridas lacerantes de mordidas. Como hordas salvajes, seis perros se avalanzaron sobre Leal que, en cuestión de segundos,",
+      "url": "https://elnuevodiario.com.do/relatos-de-hace-rato/",
+      "urlToImage": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/06/Felipe-Mora.jpeg?fit=1087%2C1166&quality=100&ssl=1",
+      "publishedAt": "2026-12-04 12:10:34",
+      "sourceName": "elnuevodiario"
+    },
+    {
+      "id": "es-3",
+      "title": "Los expertos en bienestar canino coinciden: «Si se prevén tormentas, procura que tu perro no se quede solo en casa porque los truenos les generan inquietud y estrés»",
+      "description": "El ruido de los truenos puede alterar la conducta de muchos perros y provocar inquietud, ansiedad o reacciones impulsivas. Si la previsión meteorológica anuncia tormentas, conviene organizarse para que el animal permanez",
+      "url": "https://okdiario.com/mascotas/expertos-bienestar-canino-coinciden-si-preven-tormentas-procura-que-tu-perro-no-quede-solo-casa-porque-truenos-les-generan-inquietud-estres-21285708",
+      "urlToImage": "https://okdiario.com/img/2026/11/27/perro-y-tormenta.jpg",
+      "publishedAt": "2026-12-04 12:00:24",
+      "sourceName": "okdiario"
+    },
+    {
+      "id": "es-4",
+      "title": "Hannah Hart, veterinaria: “Los gatos solo parpadean lentamente con los miembros de la familia en los que más confían”",
+      "description": "La especialista explica qué significa este gesto y cómo puede ayudar a fortalecer el vínculo con nuestra mascota",
+      "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-04/hannah-hart-veterinaria_4475005/",
+      "urlToImage": "https://images.ecestaticos.com/Z1UNoT4RFXldz7enY8ifcQHPKQc=/0x0:612x407/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F7f4%2F7f0%2Fa6c%2F7f47f0a6c29fdd4bf1cf6a94c0bde337.jpg",
+      "publishedAt": "2026-12-04 12:00:00",
+      "sourceName": "elconfidencial"
+    },
+    {
+      "id": "es-5",
+      "title": "Bart, el perro rescatista argentino que salvó a dos nenes en Venezuela y llegó a la tapa de Gente",
+      "description": "El pastor belga malinois de la Armada Argentina fue protagonista de una misión humanitaria en la que resultó fundamental para encontrar con vida a dos niños después de más de 96 horas de búsqueda. Su historia trascendió ",
+      "url": "https://www.lagaceta.com.ar/nota/1165597/espectaculos/bart-perro-rescatista-argentino-salvo-dos-nenes-venezuela-llego-tapa-gente.html",
+      "urlToImage": "https://img.lagaceta.com.ar/fotos/notas/2026/12/04/bart-perro-rescatista-argentino-salvo-dos-nenes-venezuela-llego-tapa-gente-1165597-100401.jpg",
+      "publishedAt": "2026-12-04 10:05:00",
+      "sourceName": "lagaceta_ar"
+    },
+    {
+      "id": "es-6",
+      "title": "Juan Freire, educador canino gallego: «Aunque tu perro sea el más educado del mundo, siempre debes llevarlo con correa»",
+      "description": "Un perro puede tener un comportamiento ejemplar durante los paseos y, aun así, reaccionar de forma inesperada ante una situación desconocida. Un encuentro con otro animal, un ruido fuerte o la aparición de un vehículo pu",
+      "url": "https://okdiario.com/mascotas/juan-freire-educador-canino-gallego-aunque-tu-perro-sea-mas-educado-del-mundo-siempre-debes-llevarlo-correa-21276021",
+      "urlToImage": "https://okdiario.com/img/2026/11/26/perro-con-correa.jpg",
+      "publishedAt": "2026-12-04 08:00:43",
+      "sourceName": "okdiario"
+    },
+    {
+      "id": "es-7",
       "title": "Las tres razas de perro ideales para dueños primerizos, según César Millán",
       "description": "El conocido adiestrador analiza qué opciones se adaptan mejor a dueños inexpertos según su nivel de energía y temperamento.",
       "url": "https://www.libertaddigital.com/sociedad/2026-12-04/las-tres-razas-de-perro-ideales-para-duenos-primerizos-segun-cesar-millan-7497517/",
@@ -11,7 +74,7 @@
       "sourceName": "libertaddigital"
     },
     {
-      "id": "es-1",
+      "id": "es-8",
       "title": "Firulais, un corresponsal creado con IA para la comunidad digital",
       "description": "Los recursos de los que dispone la alta tecnología han sido la base novedosa para la creación de contenidos mediante la figura de Firulais, un canino con saco y corbata que reporta y analiza noticias en el país con Intel",
       "url": "https://listindiario.com/economia/emprendimientos/20261204/firulais-corresponsal-creado-ia-comunidad-digital_932544.html",
@@ -20,7 +83,7 @@
       "sourceName": "listindiario"
     },
     {
-      "id": "es-2",
+      "id": "es-9",
       "title": "Video | Indignante caso de abandono animal en Cali: un perro habría permanecido amarrado y sin alimento durante más de 20 días",
       "description": "El canino fue rescatado por uniformados de la Policía Nacional, luego de una denuncia ciudadana. La mascota se encontraba rodeada de sus propias heces y con signos de desnutrición, después de que sus cuidadores se mudara",
       "url": "https://www.infobae.com/colombia/2026/12/04/video-indignante-caso-de-abandono-animal-en-cali-un-perro-habria-permanecido-amarrado-y-sin-alimento-durante-mas-de-20-dias/",
@@ -29,7 +92,7 @@
       "sourceName": "infobae"
     },
     {
-      "id": "es-3",
+      "id": "es-10",
       "title": "Bomberos de Hidalgo despiden a Pepe Colmillos, su perro bombero",
       "description": "El Cuerpo de Bomberos Voluntarios de Hidalgo despidió con sirenas y homenaje a Pepe Colmillos, el perro bombero criollo que acompañó a la estación durante años",
       "url": "https://lasillarota.com/hidalgo/local/2026/12/3/bomberos-de-hidalgo-despiden-a-pepe-colmillos-su-perro-bombero-540257.html",
@@ -38,7 +101,7 @@
       "sourceName": "lasillarota"
     },
     {
-      "id": "es-4",
+      "id": "es-11",
       "title": "Bart, el perro rescatista que salvó a dos niños en Venezuela, es nombrado Personaje del Año 2026 en Argentina",
       "description": "El pastor belga malinois integró el operativo internacional desplegado en el estado La Guaira tras el sismo registrado el pasado 24 de junio La entrada Bart, el perro rescatista que salvó a dos niños en Venezuela, es nom",
       "url": "https://noticialdia.com/al-dia/bart-el-perro-rescatista-que-salvo-a-dos-ninos-en-venezuela-es-nombrado-personaje-del-ano-2026-en-argentina/",
@@ -47,7 +110,7 @@
       "sourceName": "noticialdia"
     },
     {
-      "id": "es-5",
+      "id": "es-12",
       "title": "Perros que curan: Así los caninos entrenados a sanar el cerebro y el corazón",
       "description": "La interacción guiada con caninos entrenados es un recurso complementario en la atención médica y neuropsicológica para favorecer la recuperación cognitiva,",
       "url": "https://extra.com.co/noticias/perros-que-curan-asi-los-caninos-entrenados-a-sanar-el-cerebro-y-el-corazon",
@@ -56,7 +119,7 @@
       "sourceName": "extra_co"
     },
     {
-      "id": "es-6",
+      "id": "es-13",
       "title": "Mary Burch, experta en comportamiento canino: “Lamer puede ser una señal de afecto, pero también dar al perro una sensación de seguridad y consuelo”",
       "description": "La especialista explica por qué los perros lamen a sus dueños y qué emociones pueden esconderse detrás de este gesto",
       "url": "https://www.elconfidencial.com/alma-corazon-vida/2026-12-03/mary-burch-experta-en-comportamiento-canino_4474998/",
@@ -65,7 +128,7 @@
       "sourceName": "elconfidencial"
     },
     {
-      "id": "es-7",
+      "id": "es-14",
       "title": "Aseguran a un perro como parte de cateo por maltrato animal en Cuautla",
       "description": "*El canino presentaba huellas de maltrato y signos de desnutrición, por lo que fue atendido por un médico veterinario* Elementos de la Agencia de Investigación Criminal (AIC) de la Fiscalía Regional Oriente aseguraron a ",
       "url": "https://www.launion.com.mx/morelos/avances/noticias/304073-aseguran-a-un-perro-como-parte-de-cateo-por-maltrato-animal-en-cuautla.html",
@@ -74,7 +137,7 @@
       "sourceName": "launionmk"
     },
     {
-      "id": "es-8",
+      "id": "es-15",
       "title": "¿Qué hacer si tu perro se escapa?",
       "description": "El etólogo canino Paúl Méndez detalla por qué los perros pueden escapar por miedo, curiosidad o emoción y orienta sobre qué hacer y en qué momento premiarlos.",
       "url": "https://www.teleamazonas.com/programacion/magazine/noticias/perro-escapa-134913/",
@@ -83,16 +146,7 @@
       "sourceName": "teleamazonas"
     },
     {
-      "id": "es-9",
-      "title": "Relatos de hace rato",
-      "description": "Este artículo fue publicado originalmente en El Día. Las vísceras le brotaban, y la sangre cubría la mayor parte de su cuerpo, que presentaba múltiples heridas lacerantes de mordidas. Como hordas salvajes, seis perros se",
-      "url": "https://eldia.com.do/relatos-de-hace-rato/",
-      "urlToImage": "https://eldia.com.do/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-07-at-5.22.01-PM-1200x675.webp",
-      "publishedAt": "2026-12-03 18:43:19",
-      "sourceName": "eldia"
-    },
-    {
-      "id": "es-10",
+      "id": "es-16",
       "title": "Conmovedor rescate de perro abandonado hace más de 15 días en Cali: familia se mudó de casa y lo dejó amarrado",
       "description": "El video generó indignación debido a que el animal fue encontrado en lamentables condiciones, sin comida ni agua y estaba rodeado por su propia orina y heces.",
       "url": "https://www.semana.com/4patas/perros/articulo/conmovedor-rescate-de-perro-abandonado-hace-mas-de-15-dias-en-cali-familia-se-mudo-de-casa-y-lo-dejo-amarrado/202636/",
@@ -101,7 +155,7 @@
       "sourceName": "semana"
     },
     {
-      "id": "es-11",
+      "id": "es-17",
       "title": "La historia de Willow, el compañero más fiel de Sofi Martínez: cómo llegó a su vida",
       "description": "Sofi Martínez contó cómo es su relación con Willow, el perro rescatado que la acompaña.",
       "url": "https://elintransigente.com/2026/12/03/historia-willow-companero-mas-fiel-sofi-martinez-como-llego-vida/",
@@ -110,7 +164,7 @@
       "sourceName": "elintransigente"
     },
     {
-      "id": "es-12",
+      "id": "es-18",
       "title": "¡HÉROE DE CUATRO PATAS! PERRITO CALLEJERO SALVÓ A CACHORRO DE MORIR AHOGADO",
       "description": "Un valiente perro callejero se lanzó a una quebrada crecida para rescatar a un cachorro de morir ahogado.",
       "url": "https://extra.com.co/noticias/heroe-de-cuatro-patas-perrito-callejero-salvo-a-cachorro-de-morir-ahogado",
@@ -119,7 +173,7 @@
       "sourceName": "extra_co"
     },
     {
-      "id": "es-13",
+      "id": "es-19",
       "title": "Marcelo Tachauer, veterinario, desmonta los prejuicios sobre los dóberman: «Es un perro muy leal, noble e inteligente»",
       "description": "Los dóberman suelen considerarse como una raza de perro agresivo debido a su enorme tamaño y musculatura y por estar relacionados con tareas de seguridad y vigilancia. No obstante, el experto veterinario Marcelo Tachauer",
       "url": "https://okdiario.com/mascotas/marcelo-tachauer-veterinario-desmonta-prejuicios-sobre-doberman-perro-muy-leal-noble-inteligente-21336834",
@@ -128,7 +182,7 @@
       "sourceName": "okdiario"
     },
     {
-      "id": "es-14",
+      "id": "es-20",
       "title": "Reconocieron entre los Personajes del Año 2026 en Argentina a Bart, el perro que salvó vidas en La Guaira",
       "description": "Bart, el perro rescatista de raza pastor belga malinois, y su instructor de la Armada Argentina, Cristian Girotti, estuvieron en la ceremonia de Personajes del Año 2026, por su labor en La Guaira tras los terremotos del ",
       "url": "https://caraotadigital.net/mundo/reconocieron-entre-los-personajes-del-ano-2026-en-argentina-a-bart-el-perro-que-salvo-vidas-en-la-guaira/",
@@ -137,7 +191,7 @@
       "sourceName": "caraotadigital"
     },
     {
-      "id": "es-15",
+      "id": "es-21",
       "title": "Quién es Bart, el perro rescatista que conquistó la tapa de Gente 2026",
       "description": "El can de la Armada Argentina fue reconocido por su participación en una misión humanitaria.",
       "url": "https://www.bigbangnews.com/actualidad/quien-bart-perro-rescatista-conquisto-tapa-gente-2026-n104143",
@@ -146,7 +200,7 @@
       "sourceName": "bigbangnews"
     },
     {
-      "id": "es-16",
+      "id": "es-22",
       "title": "Rescatan a pitbull desnutrido en Matamoros",
       "description": "Matamoros, Tamaulipas (3 de diciembre de 2026).- Un perro aparentemente de raza Pitbull fue rescatado de una vivienda en el fraccionamiento Los Presidentes, en Matamoros, donde autoridades encontraron al animal con signo",
       "url": "https://laverdad.com.mx/2026/12/rescatan-a-pitbull-desnutrido-en-matamoros/",
@@ -155,16 +209,16 @@
       "sourceName": "laverdad_mx"
     },
     {
-      "id": "es-17",
+      "id": "es-23",
       "title": "Andreu, educador canino: “Tener un perro no es solo cuidarlo, darle de comer y pasearlo, tenés que conocerlo como animal”",
       "description": "El experto analizó el vínculo entre los seres humanos y sus mascotas y desmitificó ciertas conductas que se interpretan de forma errónea",
       "url": "https://www.lanacion.com.ar/lifestyle/mascotas/andreu-educador-canino-tener-un-perro-no-es-solo-cuidarlo-darle-de-comer-y-pasearlo-tenes-que-nid03122026/",
-      "urlToImage": "https://resizer.glanacion.com/resizer/v2/6HVNALZZBBCPHPDIBSTEV4X4PY.png?auth=d5dfe453f077feb50f7852993b344b7477f99d42a8ada933f1a37634d44f33fe&smart=true&width=2000&height=1333",
-      "publishedAt": "2026-12-03 11:48:16",
-      "sourceName": "lanacion"
+      "urlToImage": "https://www.lanacion.com.ar/resizer/v2/andreu-educador-canino-tener-un-perro-no-es-solo-6HVNALZZBBCPHPDIBSTEV4X4PY.png?auth=d5dfe453f077feb50f7852993b344b7477f99d42a8ada933f1a37634d44f33fe&width=1200&height=800&quality=70&smart=true",
+      "publishedAt": "2026-12-03 11:41:26 +0000",
+      "sourceName": "Currents"
     },
     {
-      "id": "es-18",
+      "id": "es-24",
       "title": "Los dueños de perros de Avilés vuelven a la carga: se movilizan contra las multas y el estado de los recintos caninos",
       "description": "La plataforma recogerá firmas este jueves en plaza Espala y solicitará informes veterinarios y fotografías para documentar posibles deficiencias en los recintos caninos municipales",
       "url": "https://www.lne.es/aviles/2026/12/03/duenos-perros-aviles-vuelven-carga-137136812.html",
@@ -173,70 +227,7 @@
       "sourceName": "N Menéndez"
     },
     {
-      "id": "es-19",
-      "title": "Juan Manuel Liquindoli, veterinario: “Ignorar a nuestro perro cuando llegamos a casa acaba generando frustración y daña el vínculo”",
-      "description": "El reencuentro con nuestro perro después de varias horas fuera de casa es un momento importante para ambos, pero ignorarlo deliberadamente no es la solución para evitar la ansiedad por separación",
-      "url": "https://www.lavanguardia.com/mascotas/20261203/11699738/juan-manuel-liquindoli-veterinario-ignorar-nuestro-perro-llegamos-casa-acaba-generando-frustracion-dana-vinculo-epm.html",
-      "urlToImage": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/08/20/6a86b74f2010d.r_d.997-908-0.jpeg",
-      "publishedAt": "2026-12-03 10:23:48",
-      "sourceName": "lavanguardia"
-    },
-    {
-      "id": "es-20",
-      "title": "Quién es Bart, el perro rescatista que se convirtió en uno de los protagonistas de la tapa de Personajes del Año",
-      "description": "El integrante de la Armada Argentina participó de una misión humanitaria en Venezuela y fue clave para encontrar con vida a dos niños.",
-      "url": "https://www.minutouno.com/espectaculos/quien-es-bart-el-perro-rescatista-que-se-convirtio-uno-los-protagonistas-la-tapa-personajes-del-ano-n6351980",
-      "urlToImage": "https://media.minutouno.com/p/a9bc71d9ef68e50d1856a3206b470f9d/adjuntos/150/imagenes/043/812/0043812156/1200x675/smart/bart-perro-revista-gente.png",
-      "publishedAt": "2026-12-03 10:10:00",
-      "sourceName": "minutouno"
-    },
-    {
-      "id": "es-21",
-      "title": "Tony Villa presenta su primera novela inspirada en su perro Boy",
-      "description": "El escritor sonorense Francisco Antonio Villa Martínez, conocido como Tony Villa, debutó en el mundo literario con su primera novela titulada “El regreso del Boy: Huellas de lealtad”, presentada en la Feria Internacional",
-      "url": "https://segundoasegundo.com/tony-villa-presenta-su-primera-novela-inspirada-en-su-perro-boy/",
-      "urlToImage": "https://segundoasegundo.com/wp-content/uploads/2026/12/6b1115da9ba6f.r_d.331-574-0.jpeg",
-      "publishedAt": "2026-12-03 08:58:34",
-      "sourceName": "segundoasegundo"
-    },
-    {
-      "id": "es-22",
-      "title": "Eduardo Rodríguez, experto en comportamiento canino: «Si dos perros en la calle se cruzan y uno se pone tenso, es mejor observar su reacción antes de intervenir para separarlos»",
-      "description": "Los encuentros entre perros en la calle pueden generar dudas entre sus propietarios, especialmente cuando uno de los animales se queda rígido, levanta el pelo del lomo o evita el contacto visual. Sin embargo, estos compo",
-      "url": "https://okdiario.com/mascotas/eduardo-rodriguez-experto-comportamiento-canino-si-dos-perros-calle-cruzan-uno-pone-tenso-mejor-observar-reaccion-antes-intervenir-separarlos-21285573",
-      "urlToImage": "https://okdiario.com/img/2026/11/27/perros-enfrentandose.jpg",
-      "publishedAt": "2026-12-03 08:00:36",
-      "sourceName": "okdiario"
-    },
-    {
-      "id": "es-23",
-      "title": "Personal de PC rescata un can",
-      "description": "CIUDAD FERNÁNDEZ.- La Coordinación de Protección Civil Municipal rescató un canino que se encontraba amarrado en un predio de la Colonia Moctezuma y q...",
-      "url": "https://pulsoslp.com.mx/estado/personal-de-pc-rescata-un-can-/2113955",
-      "urlToImage": "https://blobcore.pulsoslp.com.mx/images/2026/12/03/personal-de-pc-rescata-un-can-680aed48-focus-0-0-600-315.webp",
-      "publishedAt": "2026-12-03 08:00:00",
-      "sourceName": "pulsoslp_mx"
-    },
-    {
-      "id": "es-24",
-      "title": "Un estudio con 206 perros analiza cómo se comportan los bulldogs franceses",
-      "description": "La investigación ha explorado qué papel desempeñan el sexo, el estado reproductivo y el color del manto.",
-      "url": "https://www.20minutos.es/animaleros/perros/un-estudio-con-206-perros-analiza-como-se-comportan-los-bulldogs-franceses_7053920_0.html",
-      "urlToImage": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2023/03/20/perros-focus-bulldog-frances-wirestock-freepik.r_d.3000-2000-3200.jpeg",
-      "publishedAt": "2026-12-03 07:06:23",
-      "sourceName": "minutos20"
-    },
-    {
       "id": "es-25",
-      "title": "Pablo Aranda, instructor canino, en Avilés: «Un taxista no puede negarse a llevarme con mi perro de autismo»",
-      "description": "El profesional recuerda en una charla organizada por el PP que la ley castiga con hasta 30.000 euros las negativas de acceso",
-      "url": "https://www.elcomercio.es/aviles/pablo-aranda-instructor-canino-aviles-20261202080224-nt.html",
-      "urlToImage": "https://s3.ppllstatics.com/elcomercio/www/multimedia/local/2026/12/02/discapacidad-pp-RQtilZCLMLq5jHRWZYQ0qZO-1200x840@El%20Comercio.jpg",
-      "publishedAt": "2026-12-03 07:02:46",
-      "sourceName": "elcomercio_es"
-    },
-    {
-      "id": "es-26",
       "title": "Pablo Aranda, adiestrador canino avilesino: 'No hay que acariciar a los perros de servicio, no se les puede distraer'",
       "description": "'Los perros salchicha son muy útiles para ayudar a personas con movilidad reducida y mayores', afirma el experto",
       "url": "https://www.lne.es/aviles/2026/12/02/pablo-aranda-adiestrador-canino-avilesino-137091764.html",
@@ -245,7 +236,7 @@
       "sourceName": "N Menéndez"
     },
     {
-      "id": "es-27",
+      "id": "es-26",
       "title": "¿Qué regalo quiere realmente tu perro por Navidad? Lo que dice la ciencia y los expertos en comportamiento canino",
       "description": "Una investigación de la Universidad de Guelph recuerda que los perros necesitan experiencias positivas, capacidad de elección y espacios seguros, especialmente durante las fiestas",
       "url": "https://www.eldiario.es/spin/mundo-animal/regalo-quiere-realmente-perro-navidad-dice-ciencia-expertos-comportamiento-canino-pm_1_13710094.html",
@@ -254,7 +245,7 @@
       "sourceName": "Miguel Jorge"
     },
     {
-      "id": "es-28",
+      "id": "es-27",
       "title": "Video | ‘El chico de la ruana’ denunció el presunto atropello y abandono de un perro: “Siguió como si nada”",
       "description": "El creador de contenio Julián Pinilla difundió un video en Facebook en el que asegura que una conductora impactó al animal y continuó su recorrido sin detenerse a verificar su estado",
       "url": "https://www.infobae.com/colombia/2026/12/02/video-el-chico-de-la-ruana-denuncio-el-presunto-atropello-y-abandono-de-un-perro-siguio-como-si-nada/",
@@ -263,7 +254,7 @@
       "sourceName": "Johan Manuel Largo"
     },
     {
-      "id": "es-29",
+      "id": "es-28",
       "title": "Niña de tres años murió tras ser atacada por un perro en Ciudad Bolívar, sur de Bogotá: esto dicen las autoridades sobre el caso",
       "description": "El CTI de la Fiscalía asumió la investigación para esclarecer las circunstancias del hecho y establecer eventuales responsabilidades",
       "url": "https://www.infobae.com/colombia/2026/12/01/nina-de-tres-anos-murio-tras-ser-atacada-por-un-perro-en-ciudad-bolivar-sur-de-bogota-esto-dicen-las-autoridades-sobre-el-caso/",
@@ -272,7 +263,7 @@
       "sourceName": "Diego Suarez"
     },
     {
-      "id": "es-30",
+      "id": "es-29",
       "title": "En video quedó el maltrato de un hombre a una mascota raza husky en Buga, Valle del Cauca: “No le pegue al perrito parcero”",
       "description": "El hombre señalado huyó del lugar durante el procedimiento, aunque luego fue retenido por las autoridades",
       "url": "https://www.infobae.com/colombia/2026/12/01/en-video-quedo-el-maltrato-de-un-hombre-a-una-mascota-raza-husky-en-buga-valle-del-cauca-no-le-pegue-al-perrito-parcero/",
@@ -281,7 +272,7 @@
       "sourceName": "Yeison Andrés López Romero"
     },
     {
-      "id": "es-31",
+      "id": "es-30",
       "title": "Los veterinarios coinciden: no hay que despertar de golpe a los perros si mueven las patas o ladran al dormir",
       "description": "Los espasmos, gemidos o ladridos suaves al dormir suelen responder a la actividad cerebral de la fase REM; interrumpir el descanso de golpe puede asustar al perro o provocar una reacción defensiva",
       "url": "https://www.lanacion.com.ar/lifestyle/mascotas/los-veterinarios-coinciden-no-hay-que-despertar-de-golpe-a-los-perros-si-mueven-las-patas-o-ladran-nid28112026/",
@@ -290,7 +281,7 @@
       "sourceName": "Currents"
     },
     {
-      "id": "es-32",
+      "id": "es-31",
       "title": "Enrique Molina, adiestrador canino: “No es recomendable dormir con tu perro porque invade un espacio muy personal”",
       "description": "El experto sostiene que compartir la cama con una mascota puede favorecer la humanización del animal y recomienda que tenga su propio lugar para descansar.",
       "url": "https://tn.com.ar/sociedad/2026/08/16/enrique-molina-adiestrador-canino-no-es-recomendable-dormir-con-tu-perro-porque-invade-un-espacio-muy-personal/",
@@ -299,7 +290,7 @@
       "sourceName": "tn.com.ar"
     },
     {
-      "id": "es-33",
+      "id": "es-32",
       "title": "Enrique Molina, adiestrador canino: \"No debemos dormir con nuestro perro, porque invade un espacio muy personal del dueño\"",
       "description": "Enrique Molina es un conocido adiestrador canino que ayuda a dueños de perros a saber cómo educar a su mascota para que sepa comportarse en casa, entre otras ...",
       "url": "https://www.mundodeportivo.com/elotromundo/mascotas/20260719/1004208146/enrique-molina-adiestrador-canino-no-debemos-dormir-nuestro-perro-invade-espacio-personal-dueno-dct.html",
@@ -308,7 +299,7 @@
       "sourceName": "mundodeportivo.com"
     },
     {
-      "id": "es-34",
+      "id": "es-33",
       "title": "Enrique Molina, adiestrador canino: \"El gran error es humanizar al perro. Muchas personas los tratan como si fueran una persona\"",
       "description": "Enrique Molina es un conocido adiestrador canino que ayuda a dueños de perros a saber cómo educar a su mascota para que sepa comportarse en casa, entre otras ...",
       "url": "https://www.mundodeportivo.com/elotromundo/mascotas/20260531/1004189877/enrique-molina-adiestrador-canino-gran-error-humanizar-perro-muchas-personas-tratan-fueran-persona-dct.html",
@@ -317,7 +308,7 @@
       "sourceName": "mundodeportivo.com"
     },
     {
-      "id": "es-35",
+      "id": "es-34",
       "title": "Por qué no hay que saludar al perro al llegar a casa, según un entrenador canino",
       "description": "Víctor Mañero, reconocido adiestrador canino, reveló el motivo por el cual esta acción puede generarles a los animales gran estrés y ansiedad; qué dijo - ...",
       "url": "https://www.lanacion.com.ar/lifestyle/mascotas/por-que-no-hay-que-saludar-al-perro-al-llegar-a-casa-segun-un-entrenador-canino-nid02052025/",
@@ -326,7 +317,7 @@
       "sourceName": "lanacion.com.ar"
     },
     {
-      "id": "es-36",
+      "id": "es-35",
       "title": "¿Dónde llevar a pasear a mi perro en CDMX? Conoce el Parque Canino del Bosque de Aragón",
       "description": "Te decimos qué hacer en la Ciudad de México: comida, antros, bares, música, cine, cartelera teatral y todas las noticias importantes.",
       "url": "https://www.chilango.com/que-hacer/parques/donde-llevar-a-pasear-a-mi-perro-en-cdmx-conoce-el-parque-canino-del-bosque-de-aragon/",
@@ -335,7 +326,7 @@
       "sourceName": "chilango.com"
     },
     {
-      "id": "es-37",
+      "id": "es-36",
       "title": "Wilson: el Ejército confirmó que el perro encontrado no es el héroe canino",
       "description": "Pese a que tiene características similares al pastor belga, el Comando Conjunto de Operaciones Especiales confirmó que no se trata del héroe canino",
       "url": "https://www.infobae.com/colombia/2023/07/22/wilson-el-ejercito-confirmo-que-el-perro-encontrado-no-es-el-heroe-canino/",
@@ -344,7 +335,7 @@
       "sourceName": "infobae.com"
     },
     {
-      "id": "es-38",
+      "id": "es-37",
       "title": "¿Apareció Wilson? Video muestra un perro similar al héroe canino desaparecido tras búsqueda de los hermanitos en Caquetá",
       "description": "Una nueva esperanza de que el perro Wilson esté vivo surgió en las últimas horas por cuenta de un video que comenzó a circular en redes sociales. El c...",
       "url": "https://www.elcolombiano.com/colombia/video-de-perro-similar-a-wilson-el-perro-desaparecido-en-selva-de-caqueta-FC21982171",
@@ -353,7 +344,7 @@
       "sourceName": "elcolombiano.com"
     },
     {
-      "id": "es-39",
+      "id": "es-38",
       "title": "Día del Perro: Rehabilitan parque canino tapatío Jardines del Country",
       "description": "Entregan obras por 303 mil pesos en parque para perros ubicado en la Colonia Jardines del Country",
       "url": "https://www.informador.mx/jalisco/Dia-del-Perro-Rehabilitan-parque-canino-tapatio-Jardines-del-Country--20220721-0144.html",
@@ -362,7 +353,7 @@
       "sourceName": "informador.mx"
     },
     {
-      "id": "es-40",
+      "id": "es-39",
       "title": "“Perro gay”: ovacionan a un canino en marcha LGBT+ de Guadalajara",
       "description": "El divertido y controversial momento sucedió cuando su cuidadora lo alzó y todos los asistentes no dudaron en gritar y aclamarlo mientras él sacaba su lengua...",
       "url": "https://www.infobae.com/america/entretenimiento/2022/06/19/perro-gay-ovacionan-a-un-canino-en-marcha-lgbt-de-guadalajara/",
@@ -374,6 +365,61 @@
   "en": [
     {
       "id": "en-0",
+      "title": "Port Authority's newest K-9 recruits prepare for duty",
+      "description": "The dogs are undergoing 14 weeks of training in obedience, agility and scent detection.",
+      "url": "https://abc7ny.com/post/port-authoritys-newest-9-recruits-prepare-duty-newark-airport-busy-travel-hubs/20118960/",
+      "urlToImage": "https://cdn.abcotvs.com/dip/images/20119162_120426-newark-dogs.jpg?w=1600",
+      "publishedAt": "2026-12-04 23:07:59 +0000",
+      "sourceName": "Currents",
+      "title_es": "Los nuevos reclutas caninos de la Autoridad Portuaria se preparan para el servicio",
+      "description_es": "Los perros están recibiendo 14 semanas de adiestramiento en obediencia, agilidad y detección de olores."
+    },
+    {
+      "id": "en-1",
+      "title": "Man and his 81-year-old mother fatally mauled by 3 large dogs at Virginia home, authorities say",
+      "description": "ALTAVISTA, Va. (AP) — A man and his 81-year-old mother were fatally mauled by their three large Cane Corso dogs at their home in central Virginia, authorities said. A sheriff's official said the animals went into “a kill",
+      "url": "https://www.timesunion.com/news/article/man-and-his-81-year-old-mother-fatally-mauled-by-22565162.php",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04 21:08:28 +0000",
+      "sourceName": "Associated Press",
+      "title_es": "Según las autoridades, un hombre y su madre de 81 años fueron atacados mortalmente por 3 perros grandes en su casa de Virginia",
+      "description_es": "ALTAVISTA, Virginia. (AP) — Un hombre y su madre de 81 años fueron atacados mortalmente por sus tres grandes perros Cane Corso en su casa del centro de Virginia, según informaron las autoridades. Un oficial del sheriff afirmó que los animales entraron en «modo de matar»."
+    },
+    {
+      "id": "en-2",
+      "title": "Dog owners told 'take extra care' of new danger on walks as cases surge",
+      "description": "",
+      "url": "https://www.devonlive.com/news/uk-world-news/dog-owners-told-take-extra-11266881",
+      "urlToImage": "https://i2-prod.devonlive.com/incoming/article11266919.ece/ALTERNATES/s615/0_GettyImages-1364851169.jpg",
+      "publishedAt": "2026-12-04 12:16:39",
+      "sourceName": "devonlive",
+      "title_es": "A los dueños de perros se les dice que «tengan especial cuidado» con un nuevo peligro al pasear a sus mascotas, ya que los casos están aumentando",
+      "description_es": ""
+    },
+    {
+      "id": "en-3",
+      "title": "Dog-sitter guilty over death of Lakeland terrier after nine-day search for 'missing' Winnie",
+      "description": "Martin Rollinson, 36, was convicted of animal welfare offences after Lakeland terrier Winnie was found with 13 broken ribs following a nine-day search [National news]",
+      "url": "https://www.cornwalllive.com/news/uk-world-news/dog-sitter-guilty-over-death-11266776",
+      "urlToImage": "https://i2-prod.cornwalllive.com/incoming/article11266781.ece/ALTERNATES/s615/0_SVR_NEC_031226_winnie-2.jpg",
+      "publishedAt": "2026-12-04 11:33:19",
+      "sourceName": "cornwalllive",
+      "title_es": "Cuidador de perros culpable de la muerte de un terrier de Lakeland tras nueve días de búsqueda del «desaparecido» Winnie",
+      "description_es": "Martin Rollinson, de 36 años, fue condenado por delitos contra el bienestar animal después de que se encontrara al terrier de Lakeland Winnie con 13 costillas rotas tras nueve días de búsqueda [Noticias nacionales]"
+    },
+    {
+      "id": "en-4",
+      "title": "Dog-sitter's horror abuse campaign against beloved terrier found dead with 13 broken ribs",
+      "description": "Martin Rollinson, 36, was convicted of animal welfare offences after Lakeland terrier Winnie was found dead with 13 broken ribs",
+      "url": "https://www.dailyrecord.co.uk/news/crime/dog-sitters-horror-abuse-campaign-37944766",
+      "urlToImage": "https://i2-prod.dailyrecord.co.uk/news/crime/article37944763.ece/ALTERNATES/s615/1_SVR_NEC_031226_winnie-1.jpg",
+      "publishedAt": "2026-12-04 11:15:44",
+      "sourceName": "dailyrecord",
+      "title_es": "Campaña de denuncia del maltrato atroz cometido por una cuidadora de perros contra un querido terrier encontrado muerto con 13 costillas rotas",
+      "description_es": "Martin Rollinson, de 36 años, fue condenado por delitos contra el bienestar animal después de que Winnie, un terrier de Lakeland, fuera encontrado muerto con 13 costillas rotas."
+    },
+    {
+      "id": "en-5",
       "title": "Biological survival triggers: why your dog ignores training and follows its ancient hunting code",
       "description": "Discover why ignoring breed-specific instincts leads to canine aggression. Expert insights on biological triggers that every dog owner must understand for safety.",
       "url": "https://pravdareport.com/news/animal/175633-canine-behavior-myths/",
@@ -384,260 +430,223 @@
       "description_es": "Descubre por qué ignorar los instintos propios de cada raza provoca agresividad en los perros. Opiniones de expertos sobre los desencadenantes biológicos que todo dueño de perro debe comprender por motivos de seguridad."
     },
     {
-      "id": "en-1",
+      "id": "en-6",
+      "title": "Paws a thought for Police service dogs this Christmas and help them live a happy retirement",
+      "description": "Police dogs are vital members of the Force in every policing area, including here in North Wales. They are tasked with protecting the public and helping fight crime from when they come into service up until they retire. ",
+      "url": "https://www.thebangoraye.com/paws-a-thought-for-police-service-dogs-this-christmas-and-help-them-live-a-happy-retirement/",
+      "urlToImage": "https://www.thebangoraye.com/wp-content/uploads/2026/12/8712-scaled-e1796382360760.jpg",
+      "publishedAt": "2026-12-04 11:04:49",
+      "sourceName": "thebangoraye",
+      "title_es": "Dedica un pensamiento a los perros de servicio policial esta Navidad y ayúdales a disfrutar de una jubilación feliz",
+      "description_es": "Los perros policías son miembros esenciales del cuerpo en todas las áreas policiales, también aquí, en el norte de Gales. Tienen la misión de proteger a los ciudadanos y ayudar a combatir la delincuencia desde que entran en servicio hasta que se jubilan."
+    },
+    {
+      "id": "en-7",
+      "title": "'No dog should suffer this way': dog-sitter jailed over death of beloved terrier",
+      "description": "Martin Rollinson, 36, was convicted of animal welfare offences after Lakeland terrier Winnie was found dead",
+      "url": "https://www.birminghammail.co.uk/news/uk-news/no-dog-should-suffer-way-35009345",
+      "urlToImage": "https://i2-prod.chroniclelive.co.uk/incoming/article35005786.ece/ALTERNATES/s615/0_SVR_NEC_031226_winnie-2.jpg",
+      "publishedAt": "2026-12-04 11:03:04",
+      "sourceName": "birminghammail",
+      "title_es": "«Ningún perro debería sufrir así»: un cuidador de perros entra en prisión por la muerte de un querido terrier",
+      "description_es": "Martin Rollinson, de 36 años, fue condenado por delitos contra el bienestar animal después de que Winnie, un terrier de Lakeland, fuera encontrado muerto."
+    },
+    {
+      "id": "en-8",
+      "title": "Inside the job of a private jet dog concierge: Cuddles, comfort checks and quiet cabins",
+      "description": "UK-based Vicuna Air is a charter private jet service for pets.",
+      "url": "https://www.hindustantimes.com/trending/inside-the-job-of-a-private-jet-dog-concierge-cuddles-comfort-checks-and-quiet-cabins-101796381234618.html",
+      "urlToImage": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Private_Jet_concierge_Vicuna_Air_Viral_Video_1796382026601_F8SL_1796382026849_XXqG_fb7ff717-ac33-4e84-bea0-d35d8f83892b_bFQc.jpg",
+      "publishedAt": "2026-12-04 11:02:02",
+      "sourceName": "hindustantimes",
+      "title_es": "Así es el trabajo de un asistente personal para perros en un jet privado: mimos, comprobaciones de comodidad y cabinas silenciosas",
+      "description_es": "Vicuna Air, con sede en el Reino Unido, es un servicio de vuelos chárter en jets privados para mascotas."
+    },
+    {
+      "id": "en-9",
+      "title": "40 Dog Stories That Might Just Restore Your Faith In People, As Shared By This Page",
+      "description": "Not every act of courage here is a daring rescue. Sometimes it's a boy reading to a shelter dog, or a Labrador teaching a child to love his spots.",
+      "url": "https://tvovermind.com/heartwarming-dog-stories-dogheirs/",
+      "urlToImage": "https://tvovermind.com/wp-content/uploads/2026/12/6b1292ce0935a-draft-6b10d391433aa__700.jpg",
+      "publishedAt": "2026-12-04 10:15:42",
+      "sourceName": "tvovermind",
+      "title_es": "40 historias de perros que podrían devolverte la fe en las personas, según lo compartido en esta página",
+      "description_es": "No todos los actos de valentía que aparecen aquí son rescates arriesgados. A veces es un niño leyendo a un perro de un refugio, o un labrador enseñando a un niño a querer sus manchas."
+    },
+    {
+      "id": "en-10",
+      "title": "This Artist Illustrates The Hilarious Everyday Adventures Of His Jack Russel Terrier Hermes (30 Comics)",
+      "description": "Turkish cartoonist Sefa Sofuoğlu finds inspiration for his new comic series, “Hermes,” in the everyday antics of his beloved dog. From the art of begging for food to the struggles of being left home alone, his funny and ",
+      "url": "https://tvovermind.com/funny-single-panel-dog-comics-hermes-sefa-sofuoglu/",
+      "urlToImage": "https://tvovermind.com/wp-content/uploads/2026/12/6b1292b4acd3e-Hermes_bySefare_011-6b127650d77fc-6b12788b5c20a__700.jpg",
+      "publishedAt": "2026-12-04 10:15:16",
+      "sourceName": "tvovermind",
+      "title_es": "Este artista ilustra las divertidísimas aventuras cotidianas de su jack russell terrier Hermes (30 cómics)",
+      "description_es": "El dibujante turco Sefa Sofuoğlu encuentra inspiración para su nueva serie de cómics, «Hermes», en las travesuras cotidianas de su querido perro. Desde el arte de pedir comida hasta las dificultades de quedarse solo en casa, sus divertidas y"
+    },
+    {
+      "id": "en-11",
+      "title": "How do you know if your dog is cold? Is it too cold for a walk? How to keep your pet safe",
+      "description": "With severe cold and snow coming to Vermont, here's how to keep your pets safe.",
+      "url": "https://www.burlingtonfreepress.com/story/entertainment/2026/12/04/what-temperature-is-too-cold-for-dogs-it-depends-on-the-dog/93071915007/",
+      "urlToImage": "https://www.burlingtonfreepress.com/gcdn/authoring/authoring-images/2024/01/16/PKNS/72246332007-kns-jan-16-snow-6224.jpg?crop=5567,3132,x0,y371&width=1600&height=800&format=pjpg&auto=webp",
+      "publishedAt": "2026-12-04 10:10:17",
+      "sourceName": "burlingtonfreepress",
+      "title_es": "¿Cómo saber si tu perro tiene frío? ¿Hace demasiado frío para salir a pasear? Cómo mantener a salvo a tu mascota",
+      "description_es": "Con el frío intenso y la nieve que se avecinan en Vermont, te contamos cómo mantener a salvo a tus mascotas."
+    },
+    {
+      "id": "en-12",
+      "title": "From Keith Richards To Cool Dog, GTA 6'S Easter Eggs Reveal How Games Have Moved From The Edges Of Culture To The Centre #Keith #Richards #Cool #Dog, #Easter #Eggs #Reveal #Games #Have #Moved #Edges #Culture #Centre #Facebook #Twitter #Meta #Instagram #TikTok",
+      "description": "(MENAFN - The Conversation) Grand Theft Auto VI is a game designed to be talked about. Since it was launched on November 19, players have been hunting for hidden features in the game's setting, the ...",
+      "url": "https://menafn.com/1112066584/From-Keith-Richards-To-Cool-Dog-GTA-6S-Easter-Eggs-Reveal-How-Games-Have-Moved-From-The-Edges-Of-Culture-To-The-Centre",
+      "urlToImage": "https://menafn.com/updates/PR/2026-12/04/TC_71364image_story_social_new_size_social.jpg",
+      "publishedAt": "2026-12-04 09:13:54",
+      "sourceName": "menafn",
+      "title_es": "De Keith Richards a Cool Dog, los «easter eggs» de GTA 6 revelan cómo los videojuegos han pasado de estar en los márgenes de la cultura a ocupar un lugar central #Keith #Richards #Cool #Dog, #Easter #Eggs #Reveal #Games #Have #Moved #Edges #Culture #Centre #Facebook #Twitter #Meta #Instagram #TikTok",
+      "description_es": "(MENAFN - The Conversation) Grand Theft Auto VI es un videojuego diseñado para que se hable de él. Desde su lanzamiento el 19 de noviembre, los jugadores han estado buscando elementos ocultos en el entorno del juego, el..."
+    },
+    {
+      "id": "en-13",
+      "title": "Forecast and Industry Analysis of the Dog Training Equipment Market Through 2030",
+      "description": "The dog training equipment market has witnessed notable growth in recent years, driven by changing pet ownership patterns and evolving training preferences. This sector is set to continue expanding as innovations and con",
+      "url": "https://www.openpr.com/news/4707489/forecast-and-industry-analysis-of-the-dog-training-equipment",
+      "urlToImage": "https://cdn.open-pr.com/L/c/Lc04265576_k.jpg",
+      "publishedAt": "2026-12-04 07:52:17",
+      "sourceName": "openpr",
+      "title_es": "Previsión y análisis del sector del mercado de equipos de adiestramiento canino hasta 2030",
+      "description_es": "El mercado de equipos de adiestramiento canino ha experimentado un crecimiento notable en los últimos años, impulsado por los cambios en los patrones de tenencia de mascotas y la evolución de las preferencias en materia de adiestramiento. Este sector seguirá expandiéndose gracias a las innovaciones y a la"
+    },
+    {
+      "id": "en-14",
+      "title": "Armagh woman opens ‘Ireland’s first indoor soft play centre for dogs’",
+      "description": "An Armagh woman has opened what she believes is the island of Ireland’s first indoor soft play facility designed specifically for dogs.",
+      "url": "https://www.belfasttelegraph.co.uk/news/armagh-woman-opens-irelands-first-indoor-soft-play-centre-for-dogs/a/165299965.html",
+      "urlToImage": "https://prod-img.belfasttelegraph.co.uk/public/incoming/qj43b5-img-3475.jpg/alternates/BASE_SIXTEEN_NINE/IMG_3475.jpg",
+      "publishedAt": "2026-12-04 07:47:42",
+      "sourceName": "belfasttelegraph",
+      "title_es": "Una mujer de Armagh abre «el primer centro de juegos blandos cubierto de Irlanda para perros»",
+      "description_es": "Una mujer de Armagh ha abierto lo que cree que es el primer centro de juegos blandos cubierto de la isla de Irlanda diseñado específicamente para perros."
+    },
+    {
+      "id": "en-15",
+      "title": "Dog Vaccine Market is anticipated to reach USD 2,708.28 million by 2032, expanding at a CAGR of 5.7%.",
+      "description": "The Dog Vaccine Market has been developing alongside changes within the industries and user categories associated with it. The market covers various spheres, each of [read full press release...]",
+      "url": "https://express-press-release.net/news/2026/12/04/1790994",
+      "urlToImage": "https://express-press-release.net/news/wp-content/uploads/2026/11/Polaris-Logo-Blue-4-1024x1024.png",
+      "publishedAt": "2026-12-04 06:52:07",
+      "sourceName": "express_press_release_net"
+    },
+    {
+      "id": "en-16",
+      "title": "A Simple Daily Wellness Routine for Dogs: Where to Start",
+      "description": "Many dogs settle into routines quickly. Breakfast at the same time, a familiar walking route, a favorite spot on the couch once the evening winds down. That love of predictability is also a useful starting point for thei",
+      "url": "https://www.financialcontent.com/article/businesnewswire-2026-12-4-a-simple-daily-wellness-routine-for-dogs-where-to-start",
+      "urlToImage": null,
+      "publishedAt": "2026-12-04 06:32:59",
+      "sourceName": "financialcontent"
+    },
+    {
+      "id": "en-17",
+      "title": "Pet dogs kill 42-year-old doctor in Louisiana and two elderly owners in Virginia. Here's what happened and why do dogs attack their owners?",
+      "description": "In a tragic incident in Kenner, Louisiana, Dr. Mariam Fahme lost her life to her own three German shepherds, while two Cane Corsos in Virginia turned fatal against their owners. These alarming events highlight a disturbi",
+      "url": "https://economictimes.indiatimes.com/news/international/global-trends/pet-dogs-kill-42-year-old-doctor-in-louisiana-and-two-elderly-owners-in-virginia-heres-what-happened-and-why-do-dogs-attack-their-owners/articleshow/136449398.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136451935,resizemode-4,width-1200,height-900,imgsize-2160226,overlay-economictimes/articleshow.jpg",
+      "publishedAt": "2026-12-04 06:04:25",
+      "sourceName": "economictimes_indiatimes"
+    },
+    {
+      "id": "en-18",
+      "title": "Helping dogs rescued from meat farms thrive at home",
+      "description": "With patience and love, adopters help dogs heal from trauma",
+      "url": "https://www.humaneworld.org/en/all-animals/adopting-dog-from-meat-trade",
+      "urlToImage": "https://www.humaneworld.org/sites/default/files/styles/sa_social_media_facebook/public/2026-11/yp-gregg-audra-H224482-hero.jpg?h=c9a3a702&itok=vYkd3QYE",
+      "publishedAt": "2026-12-04 06:00:00",
+      "sourceName": "humaneworld_org"
+    },
+    {
+      "id": "en-19",
       "title": "Exact reason your toilet-trained dog is peeing indoors - and when to call the vet",
       "description": "It’s not always bad behaviour, Dogs Trust stresses",
       "url": "https://www.walesonline.co.uk/lifestyle/exact-reason-your-toilet-trained-35005230",
       "urlToImage": "https://i2-prod.glasgowlive.co.uk/incoming/article34997657.ece/ALTERNATES/s615/1_GettyImages-2063760838.jpg",
       "publishedAt": "2026-12-04 05:36:00",
-      "sourceName": "walesonline",
-      "title_es": "La razón exacta por la que tu perro, que ya sabe hacer sus necesidades, orina en casa, y cuándo llamar al veterinario",
-      "description_es": "Dogs Trust subraya que no siempre se trata de un mal comportamiento"
+      "sourceName": "walesonline"
     },
     {
-      "id": "en-2",
+      "id": "en-20",
       "title": "Exact reason your dog is toileting inside house despite being fully trained settee",
       "description": "Owners have been urged to never remove water, even if their dog is having accidents inside",
       "url": "https://www.irishmirror.ie/news/exact-reason-your-dog-toileting-37942002",
       "urlToImage": "https://i2-prod.irishmirror.ie/incoming/article37942318.ece/ALTERNATES/s615/0_GettyImages-2194289094.jpg",
       "publishedAt": "2026-12-04 05:34:00",
-      "sourceName": "irishmirror",
-      "title_es": "El motivo exacto por el que tu perro hace sus necesidades dentro de casa a pesar de estar completamente adiestrado",
-      "description_es": "Se ha recomendado a los dueños que nunca le quiten el agua, incluso si su perro tiene accidentes dentro de casa."
+      "sourceName": "irishmirror"
     },
     {
-      "id": "en-3",
+      "id": "en-21",
       "title": "Man hurt by ricocheted bullet while helping woman attacked by dog",
       "description": "Neighbors said they have reported aggressive dogs, allegedly from the same home, to the Toledo Police Department and the dog warden for years after the dogs attacked people.",
       "url": "https://www.13abc.com/2026/12/04/man-hurt-by-ricocheted-bullet-while-helping-woman-attacked-by-dog/",
       "urlToImage": "https://gray-wtvg-prod.gtv-cdn.com/resizer/v2/ADI2YCQQV5HQVHCMZZARGXWJZU.png?auth=47f0e82f4587a5a7aa0b7c43dd665386757764ad631f9eb20ba225d097314d71&width=1200&height=600&smart=true",
       "publishedAt": "2026-12-04 04:59:53",
-      "sourceName": "thirteen_abc",
-      "title_es": "Un hombre resulta herido por una bala rebotada mientras ayudaba a una mujer atacada por un perro",
-      "description_es": "Los vecinos afirmaron que llevan años denunciando a la Policía de Toledo y al responsable de control de animales la presencia de perros agresivos, supuestamente de la misma casa, tras haber atacado a varias personas."
+      "sourceName": "thirteen_abc"
     },
     {
-      "id": "en-4",
+      "id": "en-22",
       "title": "Woman Mauled To Death By Three German Shepherd Dogs At Her Louisiana Home",
       "description": "A 42-year-old woman was mauled to death by her three German Shepherds in her Louisiana backyard.",
       "url": "https://www.ndtv.com/world-news/woman-mauled-to-death-by-three-german-shepherd-dogs-at-her-louisiana-home-12415515",
       "urlToImage": "https://c.ndtvimg.com/2026-12/5a8n1ygzb_as_625x300_04_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
       "publishedAt": "2026-12-04 04:41:44",
-      "sourceName": "ndtv",
-      "title_es": "Una mujer muere atacada por tres perros pastores alemanes en su casa de Luisiana",
-      "description_es": "Una mujer de 42 años murió atacada por sus tres perros pastores alemanes en el patio trasero de su casa en Luisiana."
+      "sourceName": "ndtv"
     },
     {
-      "id": "en-5",
+      "id": "en-23",
       "title": "Dog behaviourist shares simple task owners should do before Christmas guests arrive",
       "description": "Christmas guests can be overwhelming for dogs, but a behaviourist has shared one simple task owners can do beforehand to help keep pets calm and stress-free over the festive season",
       "url": "https://www.getsurrey.co.uk/news/real-life/dog-behaviourist-shares-simple-task-35004728",
       "urlToImage": "https://i2-prod.getsurrey.co.uk/news/real-life/article35004727.ece/ALTERNATES/s615/1_Funny-portrait-of-cute-puppy-dog-border-collie-wearing-Christmas-costume-deer-horns-hat-near-christmas-tree-at-home.jpg",
       "publishedAt": "2026-12-04 02:25:00",
-      "sourceName": "getsurrey",
-      "title_es": "Un etólogo canino explica una sencilla tarea que los dueños deben hacer antes de que lleguen las visitas de Navidad",
-      "description_es": "Las visitas de Navidad pueden resultar abrumadoras para los perros, pero un etólogo ha explicado una sencilla tarea que los dueños pueden hacer de antemano para ayudar a que sus mascotas estén tranquilas y sin estrés durante las fiestas."
+      "sourceName": "getsurrey"
     },
     {
-      "id": "en-6",
+      "id": "en-24",
       "title": "Sharp County detention officer dog ‘a blessing,’ inmate says",
       "description": "A Goldendoodle named Strutter works as the Detention Officer Dog with the Sharp County Sheriff’s Office, where Jail Administrator Edith Elliott said he helps in tense situations.",
       "url": "https://www.kait8.com/2026/12/04/sharp-county-detention-officer-dog-blessing-inmate-says/",
       "urlToImage": "https://gray-kait-prod.gtv-cdn.com/resizer/v2/ZMLVUP565NCJ3GDZNU7E3VPPAY.png?auth=021375c534036ec27bc5ca5d4acfde30b41a727fa87a6c93d83c9d4134b2cb0e&width=1200&height=600&smart=true",
       "publishedAt": "2026-12-04 01:36:36",
-      "sourceName": "kait8",
-      "title_es": "Un perro funcionario de prisiones del condado de Sharp es «una bendición», afirma un recluso",
-      "description_es": "Un Goldendoodle llamado Strutter trabaja como perro funcionario de prisiones en la Oficina del Sheriff del condado de Sharp, donde la administradora de la cárcel, Edith Elliott, afirma que ayuda en situaciones de tensión."
+      "sourceName": "kait8"
     },
     {
-      "id": "en-7",
+      "id": "en-25",
       "title": "‘Good boy’ Freddie protecting America’s food supply has sniffed out nearly 15K lbs. of prohibited products",
       "description": "At Washington Dulles International Airport in Virginia, a U.S. Customs and Border Protection (CBP) agriculture detector dog named Freddie has reached a remarkable career milestone in defending the nation's food supply.",
       "url": "https://www.oann.com/newsroom/good-boy-freddie-protecting-americas-food-supply-has-sniffed-out-nearly-15k-lbs-of-prohibited-products/",
       "urlToImage": "https://www.oann.com/wp-content/uploads/2026/12/FOR-WEBSITE-ARTICLES-2026-12-03T164343.756.png",
       "publishedAt": "2026-12-04 01:12:38",
-      "sourceName": "oann",
-      "title_es": "Freddie, el «buen chico» que protege el suministro de alimentos de Estados Unidos, ha olfateado casi 7 toneladas de productos prohibidos",
-      "description_es": "En el Aeropuerto Internacional Washington-Dulles, en Virginia, un perro detector agrícola de la Oficina de Aduanas y Protección Fronteriza de Estados Unidos (CBP) llamado Freddie ha alcanzado un hito notable en su carrera defendiendo el suministro de alimentos del país."
-    },
-    {
-      "id": "en-8",
-      "title": "Veterinary Sciences, Vol. 13, Pages 1336: Targeted Drugs in Companion Animal Medicine: From Molecular Targets to Clinical Utility",
-      "description": "Targeted drugs are increasingly used in companion-animal medicine, but molecular specificity alone does not establish clinical utility. This narrative review evaluates agents used or investigated in dogs and cats across ",
-      "url": "https://www.mdpi.com/2306-7381/13/12/1336",
-      "urlToImage": "https://mdpi-res.com/data/mdpi-preview.png",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "mdpi",
-      "title_es": "Veterinary Sciences, vol. 13, páginas 1336: Fármacos dirigidos en la medicina de animales de compañía: de las dianas moleculares a la utilidad clínica",
-      "description_es": "Los fármacos dirigidos se utilizan cada vez más en la medicina de animales de compañía, pero la especificidad molecular por sí sola no determina la utilidad clínica. Esta revisión narrativa evalúa los agentes utilizados o investigados en perros y gatos en"
-    },
-    {
-      "id": "en-9",
-      "title": "🐶 Playful, Shy & Sweet Dogs Ready for Adoption in Lansing",
-      "description": "Lansing has some very special dogs waiting at Capital Area Humane Society for a second chance. Each one has their own story and personality, and they’re al",
-      "url": "https://www.newsbreak.com/lansing-mi-daily-brief-373348880/5046930125128-playful-shy-sweet-dogs-ready-for-adoption-in-lansing",
-      "urlToImage": "https://img.particlenews.com/img/id/1Ykptx_1HjOmw7A00",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "newsbreak",
-      "title_es": "🐶 Perros juguetones, tímidos y adorables listos para ser adoptados en Lansing",
-      "description_es": "Lansing tiene algunos perros muy especiales esperando en la Capital Area Humane Society una segunda oportunidad. Cada uno tiene su propia historia y personalidad, y todos..."
-    },
-    {
-      "id": "en-10",
-      "title": "Veterinary Sciences, Vol. 13, Pages 1340: Microbiota Transplantation in Domestic Mammals: A Systematic Review and Meta-Analysis of Controlled Efficacy and Safety Studies",
-      "description": "This review assessed the comparative efficacy and safety of fecal microbiota transplantation (FMT) and rumen microbiota transplantation (RMT) in cattle, sheep, goats, horses, dogs, cats, and pigs. We searched PubMed/MEDL",
-      "url": "https://www.mdpi.com/2306-7381/13/12/1340",
-      "urlToImage": "https://mdpi-res.com/data/mdpi-preview.png",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "mdpi",
-      "title_es": "Veterinary Sciences, vol. 13, páginas 1340: Trasplante de microbiota en mamíferos domésticos: una revisión sistemática y un metanálisis de estudios controlados de eficacia y seguridad",
-      "description_es": "Esta revisión evaluó la eficacia y la seguridad comparativas del trasplante de microbiota fecal (TMF) y del trasplante de microbiota ruminal (TMR) en bovinos, ovinos, caprinos, caballos, perros, gatos y cerdos. Realizamos una búsqueda en PubMed/MEDL"
-    },
-    {
-      "id": "en-11",
-      "title": "This Artist Illustrates The Hilarious Everyday Adventures Of His Jack Russel Terrier Hermes (30 Comics)",
-      "description": "Turkish cartoonist Sefa Sofuoğlu finds inspiration for his new comic series, “Hermes,” in the everyday antics of his beloved dog. From the art of begging for food to the struggles of being left home alone, his funny and ",
-      "url": "https://www.inkl.com/news/this-artist-illustrates-the-hilarious-everyday-adventures-of-his-jack-russel-terrier-hermes-30-comics",
-      "urlToImage": "https://images.inkl.com/s3/article/lead_image/24134713/funny-single-panel-dog-comics-hermes-sefa-sofuoglu-cover_1200_1200.jpg",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "inkl",
-      "title_es": "Este artista ilustra las divertidísimas aventuras cotidianas de su Jack Russell Terrier, Hermes (30 viñetas)",
-      "description_es": "El dibujante turco Sefa Sofuoğlu encuentra inspiración para su nueva serie de cómics, «Hermes», en las travesuras cotidianas de su querido perro. Desde el arte de pedir comida hasta las dificultades de quedarse solo en casa, sus divertidas y"
-    },
-    {
-      "id": "en-12",
-      "title": "5 Dog Breeds That Are Natural Problem Solvers (And 5 That Are Always the Problem)",
-      "description": "Have you ever watched your pup outsmart you—or, on the flip side, turn your living room into a scene of comic chaos? Some dogs just seem born to crack puzz",
-      "url": "https://www.newsbreak.com/doggo-digest-318442522/5046868241827-5-dog-breeds-that-are-natural-problem-solvers-and-5-that-are-always-the-problem",
-      "urlToImage": "https://img.particlenews.com/img/id/1q4k8u_1HjKrRSY00",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "newsbreak",
-      "title_es": "5 razas de perros que son solucionadores de problemas natos (y 5 que siempre son el problema)",
-      "description_es": "¿Alguna vez has visto a tu cachorro superarte en astucia o, por el contrario, convertir tu salón en un escenario de caos cómico? Algunos perros parecen haber nacido para resolver acertijos."
-    },
-    {
-      "id": "en-13",
-      "title": "Arkansas Toddler Has An Unusual Bond With Her Family’s Dogs, But Not Everyone Is Comfortable With It",
-      "description": "A little Arkansas girl named River grew up surrounded by a pack of loving dogs, and their incredible bond has turned her into an honorary member of the can",
-      "url": "https://www.newsbreak.com/news/5046999274497-arkansas-toddler-has-an-unusual-bond-with-her-family-s-dogs-but-not-everyone-is-comfortable-with-it",
-      "urlToImage": "https://img.particlenews.com/img/id/3GqSvW_1HjTATUC00",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "newsbreak",
-      "title_es": "Una niña pequeña de Arkansas tiene un vínculo inusual con los perros de su familia, pero no a todo el mundo le parece bien",
-      "description_es": "Una niña pequeña de Arkansas llamada River creció rodeada de una manada de perros cariñosos, y su increíble vínculo la ha convertido en miembro honorífico de la manada."
-    },
-    {
-      "id": "en-14",
-      "title": "Why Your Dog Follows You Everywhere: Exploring the Roots of Canine Devotion",
-      "description": "",
-      "url": "https://www.newsbreak.com/doggo-digest-318442522/5046905004296-why-your-dog-follows-you-everywhere-exploring-the-roots-of-canine-devotion",
-      "urlToImage": null,
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "newsbreak",
-      "title_es": "Por qué tu perro te sigue a todas partes: exploramos los orígenes de la devoción canina",
-      "description_es": ""
-    },
-    {
-      "id": "en-15",
-      "title": "Animals, Vol. 16, Pages 3873: Canine American Trypanosomiasis in Mexico: A Scoping Review of Epidemiological Distribution and Clinical Evidence",
-      "description": "Canine infection with Trypanosoma cruzi, the causative agent of American trypanosomiasis (AT), has been documented in multiple regions of Mexico. Dogs may contribute to domestic and peridomestic transmission and may serv",
-      "url": "https://www.mdpi.com/2076-2615/16/23/3873",
-      "urlToImage": "https://mdpi-res.com/data/mdpi-preview.png",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "mdpi"
-    },
-    {
-      "id": "en-16",
-      "title": "Veterinary Sciences, Vol. 13, Pages 1338: Biomechanical Comparison of a Dorsal Headless Cannulated Screw–Antirotation Pin Construct Versus Three Parallel Kirschner Wires for Canine Femoral Neck Fracture Fixation: A 3D-Printed Model Study",
-      "description": "Femoral neck fractures in dogs require constructs that resist axial loading, and the effect of fracture angle on stability is not well defined. We compared a dorsoproximal 2.5 mm fully threaded headless cannulated screw ",
-      "url": "https://www.mdpi.com/2306-7381/13/12/1338",
-      "urlToImage": "https://mdpi-res.com/data/mdpi-preview.png",
-      "publishedAt": "2026-12-04 00:00:00",
-      "sourceName": "mdpi"
-    },
-    {
-      "id": "en-17",
-      "title": "Humane Society of Delaware County updates protocols after dogs go missing",
-      "description": "The Humane Society of Delaware County has updated some protocols after three of its dogs went missing over the past month.",
-      "url": "https://www.nbc4i.com/news/local-news/delaware-county/humane-society-of-delaware-county-updates-protocols-after-dogs-go-missing/",
-      "urlToImage": "https://www.nbc4i.com/wp-content/uploads/sites/18/2026/12/Humane-Society-of-Delaware-County-updates-protocols-after-dogs-go-missing.png?w=884",
-      "publishedAt": "2026-12-03 23:00:00",
-      "sourceName": "nbc4i"
-    },
-    {
-      "id": "en-18",
-      "title": "Local inmates help train puppies to become service dogs",
-      "description": "Two four-month-old puppies have a new home at Grafton Correctional Institution. Their new roommates are incarcerated men who will spend the next year helping prepare them for a very important job: becoming service dogs f",
-      "url": "https://fox8.com/news/local-inmates-help-train-puppies-to-become-service-dogs/",
-      "urlToImage": "https://fox8.com/wp-content/uploads/sites/12/2026/12/inmates-train-puppies.png?w=900",
-      "publishedAt": "2026-12-03 22:16:30",
-      "sourceName": "fox8"
-    },
-    {
-      "id": "en-19",
-      "title": "Country singer loses home in devastating fire, credits dog with saving family",
-      "description": "The \"Break Down Here\" hitmaker rose to fame in the mid-2000s.",
-      "url": "https://pagesix.com/2026/12/03/celebrity-news/country-singer-julie-roberts-loses-home-in-fire-credits-dog-with-saving-family/",
-      "urlToImage": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feditorial-use-singer-julie-roberts-150886505.jpg",
-      "publishedAt": "2026-12-03 21:42:32",
-      "sourceName": "nypost"
-    },
-    {
-      "id": "en-20",
-      "title": "Help a friendly ghost and his shapeshifting dog escape the bowels of Hell in this old-school puzzle platformer with more than a touch of Banjo Kazooie about it",
-      "description": "",
-      "url": "https://www.pcgamer.com/games/action/help-a-friendly-ghost-and-his-shapeshifting-dog-escape-the-bowels-of-hell-in-this-old-school-puzzle-platformer-with-more-than-a-touch-of-banjo-kazooie-about-it/",
-      "urlToImage": "https://cdn.mos.cms.futurecdn.net/Ha3H4g8GNZzinL6ajxMB8D-1920-80.png",
-      "publishedAt": "2026-12-03 20:55:15",
-      "sourceName": "pcgamer"
-    },
-    {
-      "id": "en-21",
-      "title": "Service dogs, trained to detect PTSD symptoms, provide an anchor for veterans, retired law enforcement",
-      "description": "Joint Task Force K9s conditioned dogs to recognize spikes in a veteran’s cortisol, a stress hormone that accompanies PTSD flareups.",
-      "url": "https://www.stripes.com/veterans/2026-12-03/service-dogs-detect-anxiety-by-scent-23653995.html",
-      "urlToImage": "https://www.stripes.com/incoming/13c75q-joint-task-force-k9s-veterans-at-event-nc.jpg/alternates/LANDSCAPE_480/Joint%20Task%20Force%20K9s%20Veterans%20at%20Event%20NC.jpg",
-      "publishedAt": "2026-12-03 20:50:56",
-      "sourceName": "stripes"
-    },
-    {
-      "id": "en-22",
-      "title": "Dog-sitter, 36, killed beloved terrier while owners were on holiday in Lanzarote",
-      "description": "Dog-sitter Martin Rollinson, 36, was found guilty of causing unnecessary suffering to an animal after killing a family’s pet dog while its owners were on holiday in Lanzarote",
-      "url": "https://www.mirror.co.uk/news/uk-news/martin-rollinson-killed-dog-court-37942743",
-      "urlToImage": "https://i2-prod.mirror.co.uk/incoming/article37942942.ece/ALTERNATES/s615/3_Image.jpg",
-      "publishedAt": "2026-12-03 18:21:41",
-      "sourceName": "mirroruk"
-    },
-    {
-      "id": "en-23",
-      "title": "Glenview's Carriage Hill Kennels Earns Statewide Parks Award",
-      "description": "The family-owned business supports community events, dog park improvements and animal safety lessons for children.",
-      "url": "https://patch.com/illinois/glenview/glenviews-carriage-hill-kennels-earns-statewide-parks-award",
-      "urlToImage": "https://patch.com/img/cdn20/users/24142217/20261203/011709/styles/patch_image/public/photo-1-iapd-bestofthebestgala___03131321981.jpg",
-      "publishedAt": "2026-12-03 18:17:11",
-      "sourceName": "patch"
-    },
-    {
-      "id": "en-24",
-      "title": "Podcast: School dog, life after foster care, France's first presidential election",
-      "description": "A primary school in Paris is hoping a dog can help improve the learning environment as attitudes towards teaching and learning shift. The people trying to fill in the gaps of France's faltering child welfare system. And ",
-      "url": "https://www.rfi.fr/en/podcasts/spotlight-on-france/20261203-podcast-school-dog-life-after-foster-care-france-s-first-presidential-election",
-      "urlToImage": "https://s.rfi.fr/media/display/05375ed4-ef1c-11f1-8ffb-bb901a9e300d/w:1024/p:16x9/w1240-p16x9-episode-spotlight-on-france-episode-154-red.png",
-      "publishedAt": "2026-12-03 17:50:27",
-      "sourceName": "rfi_fr"
-    },
-    {
-      "id": "en-25",
-      "title": "Canine and drone teams called in to track down break-and-enter suspect in Guelph",
-      "description": "A police canine team and a drone with a thermal camera were called in to help the Guelph Police Service arrest a suspect last month.",
-      "url": "https://www.ctvnews.ca/kitchener/guelph/article/canine-and-drone-teams-called-in-to-track-down-break-and-enter-suspect-in-guelph/",
-      "urlToImage": "https://www.ctvnews.ca/resizer/v2/DRTITT7N222RC2S2PFJJK2YEM4.jpg?auth=e36b4994328ab0514040f880f8368e4c2a218be87a08dac8bda616c3ca9eebdd&smart=true&width=726&height=409",
-      "publishedAt": "2026-12-03 17:46:51",
-      "sourceName": "ctvnews"
+      "sourceName": "oann"
     },
     {
       "id": "en-26",
+      "title": "Country singer loses home in devastating fire, credits dog with saving family",
+      "description": "The “Break Down Here” hitmaker rose to fame in the mid-2000s.",
+      "url": "https://pagesix.com/2026/12/03/celebrity-news/country-singer-julie-roberts-loses-home-in-fire-credits-dog-with-saving-family/",
+      "urlToImage": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/150888201.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-03 21:42:32 +0000",
+      "sourceName": "Audrey Rock"
+    },
+    {
+      "id": "en-27",
+      "title": "Spotlight on France - Podcast: School dog, life after foster care, France's first presidential election",
+      "description": "A primary school in Paris is hoping a dog can help improve the learning environment as attitudes towards teaching and learning shift. The people trying to fill in the gaps of France's faltering child…",
+      "url": "https://www.rfi.fr/en/podcasts/spotlight-on-france/20261203-podcast-school-dog-life-after-foster-care-france-s-first-presidential-election",
+      "urlToImage": "https://s.rfi.fr/media/display/05375ed4-ef1c-11f1-8ffb-bb901a9e300d/w:1280/p:16x9/w1240-p16x9-episode-spotlight-on-france-episode-154-red.jpg",
+      "publishedAt": "2026-12-03 17:50:27 +0000",
+      "sourceName": "Sarah Elzas; Alison Hird; Jessica Phelan"
+    },
+    {
+      "id": "en-28",
       "title": "A dog sprawls out to watch Bluey like a kid watching cartoons, and there’s actually a name for that pose - AOL",
       "description": "One viral dog treats Bluey like Saturday morning cartoons, hind legs trailing behind like a toddler on the living room floor. Its taste in television might say more about canine eyesight than you'd expect.",
       "url": "https://www.aol.com/articles/dog-sprawls-watch-bluey-kid-163000000.html",
@@ -646,7 +655,7 @@
       "sourceName": "Andrew Clemente"
     },
     {
-      "id": "en-27",
+      "id": "en-29",
       "title": "Cape Town SPCA reports sharp rise in canine parvovirus cases",
       "description": "Cape Town’s SPCA says canine parvovirus cases have risen sharply, with 64 confirmed at its animal hospital in the four weeks to November 28. Vets are urging owners to check vaccinations and seek immediate treatment for s",
       "url": "https://iol.co.za/news/south-africa/2026-12-03-cape-town-spca-reports-sharp-rise-in-canine-parvovirus-cases/",
@@ -655,7 +664,7 @@
       "sourceName": "Robin-Lee Francke"
     },
     {
-      "id": "en-28",
+      "id": "en-30",
       "title": "NGO flays minister, says microchips 'won't stop dogs from breeding' | Malaysiakini",
       "description": "Rajesh asks Nga on fate of close to 60k canines caught last year.",
       "url": "https://www.malaysiakini.com/news/890426-ngo-flays-minister-says-microchips-wont-stop-dogs-from-breeding",
@@ -664,7 +673,7 @@
       "sourceName": "Currents"
     },
     {
-      "id": "en-29",
+      "id": "en-31",
       "title": "The 6 best free things to do in London this weekend [December 4-6 2026]",
       "description": "From a buzzy market crawl to a festive dog show.",
       "url": "https://www.timeout.com/london/news/best-free-things-to-do-in-london-this-weekend-december-4-6-2026-120326",
@@ -673,7 +682,7 @@
       "sourceName": "Alice Saville"
     },
     {
-      "id": "en-30",
+      "id": "en-32",
       "title": "6 Dog Breeds That Can Be Left Home Alone the Longest",
       "description": "Within reason, of course.",
       "url": "https://www.goodhousekeeping.com/relationships/pets/a74491873/dog-breeds-left-alone/",
@@ -682,7 +691,7 @@
       "sourceName": "Karla Pope"
     },
     {
-      "id": "en-31",
+      "id": "en-33",
       "title": "Beagle protecting America’s food supply has sniffed out nearly 15K lbs of prohibited products",
       "description": "Freddie, a US Customs and Border Protection agriculture detector dog, helps prevent invasive pests and foreign animal diseases from entering the United States.",
       "url": "https://nypost.com/2026/12/02/us-news/beagle-sniffing-out-threats-to-americas-food-supply-intercepts-nearly-15000-lbs-of-agricultural-products/",
@@ -691,7 +700,7 @@
       "sourceName": "Fox News"
     },
     {
-      "id": "en-32",
+      "id": "en-34",
       "title": "Veterinary specialists manage to save vision in one eye for senior dog found in vehicle",
       "description": "After narrowly saving his vision from severe infection, 13-year-old Joey Chihuahua finds a permanent home defined by hospice care standards and an unyielding demand",
       "url": "https://pravdareport.com/news/animal/175323-chihuahua-eyes-lap-rescue/",
@@ -700,7 +709,7 @@
       "sourceName": "Angela Antonova"
     },
     {
-      "id": "en-33",
+      "id": "en-35",
       "title": "The American Kennel Club Names Impact Dog Crates Its Official Travel and Safety Partner",
       "description": "Partnership brings Impact’s aluminum dog crates to the AKC community, beginning at the AKC National Championship in December...",
       "url": "https://www.globenewswire.com/news-release/2026/12/02/3414088/0/en/the-american-kennel-club-names-impact-dog-crates-its-official-travel-and-safety-partner.html",
@@ -709,7 +718,7 @@
       "sourceName": "The American Kennel Club"
     },
     {
-      "id": "en-34",
+      "id": "en-36",
       "title": "Healthy dinner for two: A cookbook for you and your dog",
       "description": "Two-part recipes in ‘Better for You, Better for Your Dog’ produce home-cooked meals for people and vet-approved adaptations for canines.",
       "url": "https://www.sandiegouniontribune.com/2026/12/02/healthy-dinner-for-two-a-cookbook-for-you-and-your-dog/",
@@ -718,7 +727,7 @@
       "sourceName": "Caron Golden"
     },
     {
-      "id": "en-35",
+      "id": "en-37",
       "title": "Why canine healthspan matters more than lifespan | Opinion",
       "description": "Canine longevity research is exploring how nutrition, lifestyle and emerging science could help dogs live longer, healthier lives.",
       "url": "https://www.newsweek.com/why-canine-healthspan-matters-more-than-lifespan-12785217",
@@ -727,7 +736,7 @@
       "sourceName": "Endre Nagy"
     },
     {
-      "id": "en-36",
+      "id": "en-38",
       "title": "Pet owners urged to seek urgent vetcare for dogs showing signs of Parvovirus",
       "description": "The Cape of Good Hope SPCA said that it recorded 64 confirmed infections in November, up from 32 in September.",
       "url": "https://www.ewn.co.za/pet-owners-urged-to-seek-urgent-vetcare-for-dogs-showing-signs-of-parvovirus/",
@@ -736,7 +745,7 @@
       "sourceName": "Mihle George"
     },
     {
-      "id": "en-37",
+      "id": "en-39",
       "title": "Cape SPCA reports 64 parvovirus cases in November as infections rise",
       "description": "The Cape of Good Hope SPCA recorded 64 canine parvovirus cases in November, up from 33 in October, and is urging owners to vaccinate dogs and seek urgent treatment when symptoms appear.",
       "url": "https://iol.co.za/capetimes/news/2026-12-02-cape-spca-reports-64-parvovirus-cases-in-november-as-infections-rise/",
@@ -745,7 +754,7 @@
       "sourceName": "Staff Reporter"
     },
     {
-      "id": "en-38",
+      "id": "en-40",
       "title": "Kenner Woman Dies in Dog Attack in Her Own Backyard",
       "description": "A Kenner woman died after being mauled by her own dogs in her backyard, police say. She had called 911 during the attack.",
       "url": "https://hoodline.com/2026/12/kenner-woman-42-dies-after-her-own-german-shepherds-attack-her-in-backyard/",
@@ -754,7 +763,7 @@
       "sourceName": "Hannah Mitchell"
     },
     {
-      "id": "en-39",
+      "id": "en-41",
       "title": "Protect Pennsylvania and the Dogs We Love: Buy Your Dog's 2027 License before January",
       "description": "Harrisburg, PA –Today, Pennsylvania Department of Agriculture Dog Wardens Brittany Lownes and Anastacia Bear introduced some furry, adoptable canine ...",
       "url": "https://www.pa.gov/agencies/pda/newsroom/protect-pa-and-the-dogs-we-love--buy-your-dog-s-2027-license-bef",
@@ -763,7 +772,7 @@
       "sourceName": "Currents"
     },
     {
-      "id": "en-40",
+      "id": "en-42",
       "title": "My Four-Season Companion: A Black Lab, the Bleak Months and the Yard We Can’t Wait to Reclaim",
       "description": "A headstrong dog and a reluctant owner endure winter together, one cold trip outside at a time.",
       "url": "https://www.narratively.com/p/black-lab-bleak-months-and-the-yard",
@@ -772,7 +781,7 @@
       "sourceName": "Amy Nicholson"
     },
     {
-      "id": "en-41",
+      "id": "en-43",
       "title": "And the winner of the National Dog Show 2026 is — a hound named Rocker: ‘Undeniable star quality’",
       "description": "Rocker, a Black and Tan Coonhound, defeated over 2,000 competitors to win Best in Show at the 25th annual National Dog Show.",
       "url": "https://nypost.com/2026/12/01/lifestyle/the-winner-of-best-in-show-at-national-dog-show-2026/",
@@ -781,7 +790,7 @@
       "sourceName": "Reda Wigle"
     },
     {
-      "id": "en-42",
+      "id": "en-44",
       "title": "Wikipedia Is Keeping Alive the New York Times's Bizarre Dog Rape Story: Israel-Hating Editors Repeatedly Delete ‘Not Reliable’ Criticisms of Kristof Piece",
       "description": "The largely discredited New York Times report, which claimed Israeli troops used a trained dog to rape a male Palestinian \"journalist,\" has spread widely across Wikipedia in the six months since the article was published",
       "url": "https://freebeacon.com/media/wikipedia-is-keeping-alive-the-new-york-timess-bizarre-dog-rape-story-israel-hating-editors-repeatedly-delete-not-reliable-criticisms-of-kristof-piece/",
@@ -790,7 +799,7 @@
       "sourceName": "Jon Levine"
     },
     {
-      "id": "en-43",
+      "id": "en-45",
       "title": "TSA 2027 Canine Calendar celebrates hardworking, bomb-sniffing dogs",
       "description": "A bug-eyed German shorthaired pointer named Bolt, a speedy Labrador retriever named Epic, and more are featured in the free calendar.",
       "url": "https://www.popsci.com/environment/tsa-dog-calendar-2027/",
@@ -799,7 +808,7 @@
       "sourceName": "Sarah Durn"
     },
     {
-      "id": "en-44",
+      "id": "en-46",
       "title": "TSA unleashes its 2027 calendar featuring its cutest working canines",
       "description": "The TSA has unleashed its 2027 Canine Calendar, its annual tradition of honoring the more than 1,000 explosives detection canines that work at airports across the country.",
       "url": "https://www.denver7.com/science-and-tech/animals-and-insects/tsa-unleashes-its-2027-calendar-featuring-its-cutest-working-canines",
@@ -808,7 +817,7 @@
       "sourceName": "Kelly Broderick"
     },
     {
-      "id": "en-45",
+      "id": "en-47",
       "title": "Indiana police officer rescues 75 shelter dogs and trains them to become K-9 officers; one was just hours from euthanasia before being saved and another helped find two missing girls",
       "description": "An Indiana police officer has given shelter dogs a second chance by rescuing them and training them to become police K-9s. Rob Prichard, a K-9 officer with the Plainfield Police Department, founded Redemption Ranch K9 Re",
       "url": "https://timesofindia.indiatimes.com/world/us/indiana-police-officer-rescues-75-shelter-dogs-and-trains-them-to-become-k-9-officers-one-was-just-hours-from-euthanasia-before-being-saved-and-another-helped-find-two-missing-girls/articleshow/136289004.cms",
@@ -817,7 +826,7 @@
       "sourceName": "TOI World Desk"
     },
     {
-      "id": "en-46",
+      "id": "en-48",
       "title": "AKC Canine Health Foundation Selects Three Finalists for 2026 Canine Health Discovery of the Year Award",
       "description": "Aging minds, city germs and brand-new DNA: three discoveries are in the running for canine health science’s top honor....",
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412374/0/en/akc-canine-health-foundation-selects-three-finalists-for-2026-canine-health-discovery-of-the-year-award.html",
@@ -826,7 +835,7 @@
       "sourceName": "The American Kennel Club"
     },
     {
-      "id": "en-47",
+      "id": "en-49",
       "title": "Pittsburgh airport’s Epic and his smile lands a spot in TSA’s 2027 canine calendar",
       "description": "Epic is among 13 dogs honored; the free calendar is available for download at TSA.gov.",
       "url": "https://www.pennlive.com/life/2026/11/pittsburgh-airports-epic-and-his-smile-lands-a-spot-in-tsas-2027-canine-calendar.html",
@@ -835,7 +844,7 @@
       "sourceName": "PennLive Express Desk; Megan Lavey-Heaton; Penn-Express-Desk; Mlavey; Mheaton Com"
     },
     {
-      "id": "en-48",
+      "id": "en-50",
       "title": "Voicemail, a 10-month old silly boy, is waiting for you at St. Pete's Friends of Strays",
       "description": "Voicemail, a 10-month old puppy is available for adoption at St. Petersburg, Florida's Friends of Strays as of Nov. 30, 2026.",
       "url": "https://www.cltampa.com/news/voicemail-a-10-month-old-silly-boy-is-waiting-for-you-at-st-petes-friends-of-strays/",
@@ -844,7 +853,7 @@
       "sourceName": "Jessica Salmond"
     },
     {
-      "id": "en-49",
+      "id": "en-51",
       "title": "The American Kennel Club Honors Two Heroic Canines with AKC DOGNY Paw of Courage Award",
       "description": "NEW YORK, Nov. 30, 2026 (GLOBE NEWSWIRE) -- The American Kennel Club (AKC®), a not-for-profit organization that is the world’s largest registry of...",
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412182/0/en/the-american-kennel-club-honors-two-heroic-canines-with-akc-dogny-paw-of-courage-award.html",
@@ -853,7 +862,7 @@
       "sourceName": "The American Kennel Club"
     },
     {
-      "id": "en-50",
+      "id": "en-52",
       "title": "2027 TSA Canine Calendar unleashed, available for download",
       "description": "/PRNewswire/ -- The Transportation Security Administration (TSA) today continued its annual tradition of honoring the agency's more than 1,000 explosives...",
       "url": "https://www.prnewswire.com/news-releases/2027-tsa-canine-calendar-unleashed-available-for-download-302952757.html",
@@ -862,7 +871,7 @@
       "sourceName": "Transportation Security Administration"
     },
     {
-      "id": "en-51",
+      "id": "en-53",
       "title": "Pittsburgh airport’s explosives detection canine Epic to be featured in 2027 TSA calendar",
       "description": "Epic, a Labrador retriever stationed at Pittsburgh International Airport, is among 13 dogs featured in the newly released 2027 Transportation …",
       "url": "https://www.wpxi.com/news/local/pittsburgh-airports-explosives-detection-canine-epic-be-featured-2027-tsa-calendar/KZER4AAGTBH37LEYNIV56T57CM/",
@@ -871,7 +880,7 @@
       "sourceName": "Jess Shannon"
     },
     {
-      "id": "en-52",
+      "id": "en-54",
       "title": "Lights, camera, woof! Buenos Aires festival puts dogs in the spotlight",
       "description": "Dogs joined filmmakers and movie lovers on the red carpet and at outdoor screenings as the Festival de Canes returned to Buenos Aires for its fourth edition. The free event brought together canine companions and cinema e",
       "url": "https://www.euronews.com/2026/11/30/lights-camera-woof-buenos-aires-festival-puts-dogs-in-the-spotlight",
@@ -880,7 +889,7 @@
       "sourceName": "Ilaria Federico"
     },
     {
-      "id": "en-53",
+      "id": "en-55",
       "title": "Graeme Hall’s eviction from Strictly leaves fans with big question",
       "description": "The Dogs Behaving (Very) Badly trainer was in the dance-off with reality star Dani Dyer",
       "url": "https://www.standard.co.uk/showbiz/graeme-hall-strictly-come-dancing-b1306955.html",
@@ -889,7 +898,7 @@
       "sourceName": "Ekin Karasin"
     },
     {
-      "id": "en-54",
+      "id": "en-56",
       "title": "Graeme Hall and Lauren Oakley depart Strictly",
       "description": "Dogs Behaving (Very) Badly trainer Graeme Hall and Lauren Oakley have been eliminated from Strictly Come Dancing before next week's quarter-final.",
       "url": "https://www.rte.ie/entertainment/2026/1130/1601101-strictly-come-dancing/",
@@ -898,7 +907,7 @@
       "sourceName": "Currents"
     },
     {
-      "id": "en-55",
+      "id": "en-57",
       "title": "Sweet Husky Waiting Patiently To Meet His New Baby Human Will Melt Your Heart - Cuteness",
       "description": "It's amazing to see a canine bond form when a new baby is brought home. For Theo the Siberian husky, that bond started before his baby sister was even born!",
       "url": "https://www.cuteness.com/2324483/sweet-husky-waiting-patiently-meet-new-baby-human-melt-heart/",
@@ -907,7 +916,7 @@
       "sourceName": "Katy Kroll"
     },
     {
-      "id": "en-56",
+      "id": "en-58",
       "title": "This breed just won the National Dog Show. Does it belong in NYC?",
       "description": "He ain’t nothin’ but a hound dog… but NYC loves him.",
       "url": "https://nypost.com/2026/11/29/lifestyle/this-breed-just-won-the-national-dog-show-does-it-belong-in-nyc/",
@@ -916,7 +925,7 @@
       "sourceName": "Faran Krentcil"
     },
     {
-      "id": "en-57",
+      "id": "en-59",
       "title": "Diesel, beloved Baton Rouge courthouse canine, dies: ‘Made sure they didn’t face it alone’",
       "description": "Diesel, the 19th Judicial District Court’s original facility dog, died last week, surrounded by the court staff that loved and took care of him.",
       "url": "https://www.theadvocate.com/baton_rouge/news/courts/diesel-baton-rouge-courthouse-dog/article_1c98941c-6887-46ec-a333-3daafaaa6933.html",
@@ -925,7 +934,7 @@
       "sourceName": "Quinn Coffman"
     },
     {
-      "id": "en-58",
+      "id": "en-60",
       "title": "Your Dog Licks Your Ears for a Reason — and It's Not What You Think",
       "description": "It’s a truth universally acknowledged (amongst dog owners, at any rate) that your furry friend loves to lick you. From giant slurps to quick licks and slobbery kisses to nose boops, it’s hard to resist this particular fo",
       "url": "https://thedogsnobs.com/your-dog-licks-your-ears-for-a-reason-and-its-not-what-you-think/",
@@ -934,16 +943,7 @@
       "sourceName": "Amanda OBrien"
     },
     {
-      "id": "en-59",
-      "title": "Exclusive | Indiana cop saves shelter dogs from death — and turns them into crime-fighting K-9s: ‘Take a chance’",
-      "description": "The Post visited Redemption Ranch K9 Rescue, a nonprofit that rescues unwanted dogs from shelters, trains them to become police canines and pairs them with cops across the country.",
-      "url": "https://nypost.com/2026/11/27/us-news/indiana-cop-saves-shelter-dogs-from-death-turns-them-into-k-9s/",
-      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/149949949.jpg?quality=75&strip=all&w=1200",
-      "publishedAt": "2026-11-27 19:55:47 +0000",
-      "sourceName": "Georgia Worrell"
-    },
-    {
-      "id": "en-60",
+      "id": "en-61",
       "title": "THE CANINE PROJECT LAUNCHES FURVIVE - BRINGING LUXURY SKINCARE INGREDIENTS TO DOG BATH DAY",
       "description": "New all-in-one Shampoo + Conditioner + Body Wash pairs Brazilian Copaiba with premium skincare ingredients in a formula thoughtfully created for canine skin",
       "url": "https://www.manilatimes.net/2026/10/09/tmt-newswire/globenewswire/the-canine-project-launches-furvive-bringing-luxury-skincare-ingredients-to-dog-bath-day/2442318",
@@ -952,7 +952,7 @@
       "sourceName": "manilatimes.net"
     },
     {
-      "id": "en-61",
+      "id": "en-62",
       "title": "Canine cardio? How a mobile dog gym keeps your pup healthy",
       "description": "Waggin' Wheels is a mobile dog gym in Halifax that comes right to your door. The business helps dogs exercise safely in the heat of summer or in the dead of win...",
       "url": "https://www.cbc.ca/player/play/video/9.6888463?cmp=rss",
@@ -961,7 +961,7 @@
       "sourceName": "cbc.ca"
     },
     {
-      "id": "en-62",
+      "id": "en-63",
       "title": "Madras Canine Club’s dog shows draw to a close",
       "description": "All Breeds Championship dog shows by Madras Canine Club conclude with German Shepherds and Doberman winning top prizes.",
       "url": "https://www.thehindu.com/news/cities/chennai/madras-canine-clubs-dog-shows-draw-to-a-close/article69116790.ece",
@@ -970,7 +970,7 @@
       "sourceName": "thehindu.com"
     },
     {
-      "id": "en-63",
+      "id": "en-64",
       "title": "Is dog perfume necessary for your canine companion?",
       "description": "Luxury fashion house Dolce & Gabbana has unveiled a new dog perfume named \"Fefé.\"",
       "url": "https://www.thesouthafrican.com/lifestyle/pets/is-dog-perfume-necessary-for-your-canine-companion/",
@@ -979,7 +979,7 @@
       "sourceName": "thesouthafrican.com"
     },
     {
-      "id": "en-64",
+      "id": "en-65",
       "title": "Recognising signs of canine asthma in your Dog",
       "description": "Asthma in dogs is an allergic disease characterised by inflammation and constriction of the small airways in the lungs...",
       "url": "https://www.thesouthafrican.com/lifestyle/pets/recognising-signs-of-canine-asthma-in-your-dog/",
@@ -988,7 +988,7 @@
       "sourceName": "thesouthafrican.com"
     },
     {
-      "id": "en-65",
+      "id": "en-66",
       "title": "Taiwan to soon welcome its first indigenous dog as a police canine",
       "description": "",
       "url": "https://focustaiwan.tw/society/202404200004",
@@ -997,7 +997,7 @@
       "sourceName": "focustaiwan.tw"
     },
     {
-      "id": "en-66",
+      "id": "en-67",
       "title": "Detroit TSA canine handler suspended over video of him pulling dog",
       "description": "A TSA canine handler was suspended from his duties after a viral video captured him aggressively yanking a bomb-detecting dog in a busy airport.",
       "url": "https://nypost.com/2023/05/08/detroit-tsa-worker-suspended-over-video-of-him-pulling-dog/",
@@ -1006,7 +1006,7 @@
       "sourceName": "nypost.com"
     },
     {
-      "id": "en-67",
+      "id": "en-68",
       "title": "Curtains come down on Madras Canine Club’s dog shows",
       "description": "570 dogs belonging to 69 breeds participated in the two-day event",
       "url": "https://www.thehindu.com/news/cities/chennai/curtains-come-down-on-madras-canine-clubs-dog-shows/article65880058.ece",
@@ -1015,7 +1015,7 @@
       "sourceName": "thehindu.com"
     },
     {
-      "id": "en-68",
+      "id": "en-69",
       "title": "Madras Canine Club’s All Breeds Championship Dog Shows begin",
       "description": "Over 570 canines from 69 different breeds have registered this year",
       "url": "https://www.thehindu.com/news/cities/chennai/madras-canine-clubs-all-breeds-championship-dog-shows-begin/article65875162.ece",
